@@ -87,6 +87,17 @@ ul {
 }
 
 /* Navbar */
+.top-bar {
+  background-color: #000033;
+  padding: 10px 5%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 30px;
+  font-size: 0.9rem;
+  color: #fff;
+}
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -329,11 +340,7 @@ ul {
 @media (max-width: 768px) {
   /* Top Bar */
   .top-bar {
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 10px !important;
-    text-align: center;
+    display: none !important;
   }
   
   /* Navbar */
@@ -354,7 +361,9 @@ ul {
     background-color: var(--bg-darker);
     flex-direction: column;
     justify-content: flex-start;
-    padding-top: 80px;
+    align-items: flex-start;
+    padding: 80px 30px 30px;
+    gap: 25px;
     transition: right 0.3s ease;
     box-shadow: -5px 0 15px rgba(0,0,0,0.5);
     z-index: 100;
@@ -366,6 +375,9 @@ ul {
   
   .mobile-only-actions {
     display: block;
+    width: 100%;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
   }
   
   /* Hero Section */
