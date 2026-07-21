@@ -42,7 +42,7 @@ const Services = () => {
       </span>
       <h2 className="heading-secondary" style={{ marginTop: '10px', color: '#000', fontSize: '3rem' }}>Logistic & Transport</h2>
       
-      <div className="services-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)' }}>
+      <div className="services-grid">
         {servicesData.map((service, index) => (
           <Link to="/services" key={index} style={{ textDecoration: 'none' }}>
             <div className="service-card" style={{ position: 'relative', borderRadius: '0', border: 'none', height: '300px', overflow: 'hidden', cursor: 'pointer' }}>
